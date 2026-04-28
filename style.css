@@ -1,0 +1,309 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+ 
+body {
+  background: #f5f5f5;
+}
+ 
+/* HEADER */
+header {
+  background: #031b8c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  color: white;
+}
+ 
+.logo img {
+  height: 80px;
+}
+ 
+nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+ 
+nav a:hover {
+  color: #ff751f;
+}
+ 
+/* BANNER */
+.banner {
+  margin: 30px auto;
+  width: 90%;
+  height: 300px;
+  background: linear-gradient(120deg, #ffffff 50%, #031b8c 50%);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+}
+ 
+.banner-text h1 {
+  color: #031b8c;
+}
+ 
+.banner-text span {
+  color: #ff751f;
+}
+ 
+.banner-text p {
+  margin: 15px 0;
+}
+ 
+.banner-text button {
+  background: #ff751f;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+ 
+.banner-text button:hover {
+  opacity: 0.8;
+}
+ 
+/* SEÇÕES */
+.section {
+  width: 90%;
+  margin: 40px 0 40px 40px;
+}
+.section h2 {
+  margin-bottom: 20px;
+  color: #031b8c;
+}
+ 
+/* PRODUTOS */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 150px); /* 4 colunas fixas com largura 150px */
+  gap: 40px; /* espaçamento entre colunas e linhas */
+  justify-content: flex-start; /* alinha o grid à esquerda */
+}
+ 
+.product {
+  width: 150px;
+  text-align: center;
+}
+ 
+.circle {
+  width: 150px;
+  height: 150px;
+  background: #031b8c;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+ 
+.circle:hover {
+  transform: scale(1.1);
+  background: #ff751f;
+}
+ 
+.circle img {
+  width: 80px;
+}
+ 
+.product p {
+  font-weight: bold;
+}
+ 
+/* FOOTER */
+footer {
+  background: #031b8c;
+  color: white;
+  margin-top: 150px;
+  padding: 40px 20px;
+}
+ 
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+ 
+.footer-logo img {
+  width: 200px;
+}
+ 
+.footer-section {
+  max-width: 250px;
+}
+ 
+.footer-section h3 {
+  margin-bottom: 10px;
+  color: #ff751f;
+}
+ 
+.footer-section a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 5px 0;
+  transition: 0.3s;
+}
+ 
+.footer-section a:hover {
+  color: #ff751f;
+}
+ 
+.footer-copy {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 20px;
+  opacity: 0.7;
+}
+html {
+  scroll-behavior: smooth;
+}
+.produto-detalhe {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.detalhe-box {
+  background: #5a5fcf;
+  width: 80%;
+  max-width: 900px;
+  border-radius: 15px;
+  padding: 30px;
+  color: white;
+  position: relative;
+}
+
+.fechar {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  cursor: pointer;
+}
+
+.detalhe-conteudo {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.detalhe-img img {
+  width: 250px;
+}
+
+.preco {
+  background: black;
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+  margin: 10px 0;
+}
+.footer-social {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.footer-social i {
+  font-size: 22px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-social i:hover {
+  color: #ff751f;
+  transform: scale(1.2);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.card {
+  width: 200px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 80%;
+  border-radius: 8px;
+}
+
+.descricao {
+  font-size: 14px;
+  margin: 15px 0;
+  text-align: left;
+}
+
+.preco {
+  font-size: 18px;
+  font-weight: bold;
+  color: black;
+  background-color: transparent; /* ou remove */
+}
+.produtos {
+  display: flex;
+  gap: 20px; /* espaço entre os cards */
+  flex-wrap: wrap; /* quebra linha se não couber */
+}
+
+.card {
+  width: 200px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+}
+
+.descricao {
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.preco {
+  font-weight: bold;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  color: white;
+  background-color: #ff751f;
+  transform: translateY(-5px); /* sobe um pouquinho */
+}
